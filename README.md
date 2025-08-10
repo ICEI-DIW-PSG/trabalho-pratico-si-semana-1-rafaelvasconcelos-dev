@@ -4,16 +4,16 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+Nome: Rafael Vasconcelos de Assis
+Matricula: 898374
 
 ## Tela de inspeção com navegador
 
-`<Coloque aqui o print da tela de inspeção do seu navegador>`
+![Print da tela de inspeção do meu navegador Google Chrome. Site FUNDAC - Local onde trabalho atualmente. 171 Requests](images/Print_Resultado_Inspecao_Network.png)
 
 ## Tela de projeto no Replit
 
-`<Coloque aqui o print da tela do projeto no Replit>`
+![Print da tela do projeto no Replit - Hello World](images/Print_Pagina_Hello_World_-_replit.png)
 
 
 ## Orientações sobre Linguagem MarkDown
